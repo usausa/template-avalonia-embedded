@@ -11,7 +11,8 @@
              s:DataContextResolver.Type="application:MainViewModel"
              Classes="screen"
              d:DesignWidth="800" d:DesignHeight="480"
-             FontSize="20">
+             FontSize="20"
+             FontFeatures="+tnum">
 
     <Grid navigation:NavigationContainer.Navigator="{Binding Navigator}" />
 
