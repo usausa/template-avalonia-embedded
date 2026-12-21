@@ -30,11 +30,15 @@
     // XAML
     "xmlns",
     "xmlns:x",
+    "xmlns:sys",
     "xmlns:d",
     "xmlns:mc",
 
     // RaspberryDotNet
     "xmlns:rpi",
+
+    // Behaviors
+    "xmlns:i",
 
     // Smart
     "xmlns:s",
@@ -46,6 +50,8 @@
 
     // Application
     "xmlns:application",
+    "xmlns:app",
+    "xmlns:local",
     "xmlns:shell",
     "xmlns:diagnostics",
 
@@ -74,7 +80,8 @@
     "xmlns:models",
     "xmlns:entity",
 
-    // Modules
+    // Views and modules
+    "xmlns:views",
     "xmlns:modules",
     "xmlns:module",
 
