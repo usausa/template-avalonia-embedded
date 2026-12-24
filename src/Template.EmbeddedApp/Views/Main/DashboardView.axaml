@@ -133,8 +133,8 @@
                                                Classes="label"
                                                Text="CPU" />
                                     <ProgressBar Grid.Row="0" Grid.Column="1"
-                                                 Value="{Binding CpuUsage}"
-                                                 Maximum="100" />
+                                                 Maximum="100"
+                                                 Value="{Binding CpuUsage}" />
                                     <TextBlock Grid.Row="0" Grid.Column="2"
                                                HorizontalAlignment="Right"
                                                Text="{Binding CpuUsage, StringFormat='{}{0:F1} %'}" />
@@ -149,8 +149,8 @@
                                                                Classes="label"
                                                                Text="{Binding Index, StringFormat='CPU{0}'}" />
                                                     <ProgressBar Grid.Column="1"
-                                                                 Value="{Binding Usage}"
-                                                                 Maximum="100" />
+                                                                 Maximum="100"
+                                                                 Value="{Binding Usage}" />
                                                     <TextBlock Grid.Column="2"
                                                                HorizontalAlignment="Right"
                                                                Text="{Binding Usage, StringFormat='{}{0:F1} %'}" />
@@ -162,8 +162,8 @@
                                                Classes="label"
                                                Text="Memory" />
                                     <ProgressBar Grid.Row="2" Grid.Column="1"
-                                                 Value="{Binding MemoryUsage}"
-                                                 Maximum="100" />
+                                                 Maximum="100"
+                                                 Value="{Binding MemoryUsage}" />
                                     <TextBlock Grid.Row="2" Grid.Column="2"
                                                HorizontalAlignment="Right">
                                         <TextBlock.Text>
@@ -177,8 +177,8 @@
                                                Classes="label"
                                                Text="Disk" />
                                     <ProgressBar Grid.Row="3" Grid.Column="1"
-                                                 Value="{Binding DiskUsage}"
-                                                 Maximum="100" />
+                                                 Maximum="100"
+                                                 Value="{Binding DiskUsage}" />
                                     <TextBlock Grid.Row="3" Grid.Column="2"
                                                HorizontalAlignment="Right">
                                         <TextBlock.Text>
