@@ -2,7 +2,7 @@ namespace Template.EmbeddedApp.Services;
 
 using RaspberryDotNet.SystemInfo;
 
-public sealed record RaspberrySnapshot(double Temperature, double ArmClock, double CoreClock, double CoreVoltage, ThrottledFlags Throttled);
+public sealed record RaspberrySnapshot(double Temperature, double ArmClock, double CoreClock, double CoreVoltage, ThrottledFlags? Throttled);
 
 public sealed class RaspberryService : IDisposable
 {

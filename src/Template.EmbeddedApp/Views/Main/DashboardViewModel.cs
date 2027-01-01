@@ -49,11 +49,12 @@ public sealed partial class IndicatorItem : ObservableObject
         this.occurred = occurred;
     }
 
-    public void Update(ThrottledFlags flags)
+    public void Update(ThrottledFlags? flags)
     {
-        HasValue = true;
-        IsActive = (flags & current) != 0;
-        HasOccurred = (flags & occurred) != 0;
+        var value = flags.GetValueOrDefault();
+        HasValue = flags.HasValue;
+        IsActive = (value & current) != 0;
+        HasOccurred = (value & occurred) != 0;
     }
 }
 
